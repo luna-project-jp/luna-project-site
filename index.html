@@ -74,6 +74,40 @@ footer { border-top: 1px solid var(--line); padding: 1.5rem 0; }
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }
 }
+
+/* Sakura pink page palette */
+:root {
+  background: #fff0f6;
+  color: #4e233b;
+  --rose: #9b225b;
+  --line: #edb4cf;
+  --card: #fff8fc;
+}
+body {
+  background: radial-gradient(ellipse at 88% 6%, #ffc8e1 0, transparent 33rem),
+    linear-gradient(180deg, #fff0f6, #fff8fb 52%, #ffe5f1);
+}
+header nav a { color: var(--rose); }
+h1, h2, .entry h3 { color: var(--rose); }
+.hero { gap: clamp(1.5rem, 5vw, 3.5rem); }
+.button {
+  background: linear-gradient(135deg, #ad2a69, #8b2054);
+  box-shadow: 0 5px 0 #eaa8c7;
+}
+.spec {
+  background: radial-gradient(ellipse at 45% 25%, #fff4fa, #ffc3df);
+  border-radius: 3rem 3rem 2rem 2rem;
+}
+#roadmap li { border-top-color: #d869a0; }
+#updates .entry {
+  background: #ffeaf4;
+  border-inline-start: .3rem solid #c54c87;
+}
+#updates dd + dd {
+  border-top: 1px solid var(--line);
+  margin-top: .65rem;
+  padding-top: .65rem;
+}
 </style>
 </head>
 <body>
@@ -96,7 +130,7 @@ footer { border-top: 1px solid var(--line); padding: 1.5rem 0; }
   <h2>更新記録</h2>
   <dl class="entry">
     <dt><time datetime="2026-12-10">2026年12月10日</time></dt>
-    <dd>ホームページを桜色とローズピンクのデザインに変更。</dd>
+    <dd>ルナのイメージカラーに合わせ、桜色の背景とローズピンクの見出し・ボタンでホームページを統一。</dd>
     <dd>製作日記の第1回「3Dプリンターを買いました」と更新記録を追加。</dd>
     <dd>ホームページを公開し、第1号機の紹介と製作工程を掲載。</dd>
   </dl>

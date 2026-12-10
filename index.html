@@ -14,7 +14,7 @@ a:focus-visible{outline:2px solid #ffabd2;outline-offset:6px}
 header,main,footer{width:min(1080px,90%);margin:auto}
 header{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1.5rem 0;border-bottom:1px solid #49364d}
 header strong{letter-spacing:.14em}
-nav{display:flex;gap:1.4rem;font-size:.9rem}
+nav{display:flex;flex-wrap:wrap;gap:1.4rem;font-size:.9rem}
 .hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:2rem;padding:5rem 0 4rem}
 h1,h2,h3,p{margin:0 0 .65em}
 h1{font-size:clamp(2.6rem,7vw,5.7rem);line-height:1.06;letter-spacing:-.045em}
@@ -38,7 +38,7 @@ footer{border-top:1px solid #49364d;padding:1.5rem 0;color:#d6c1db}
 </style>
 </head>
 <body>
-<header><strong>LUNA PROJECT</strong><nav aria-label="ページ内の案内"><a href="#about">第1号機</a><a href="#roadmap">製作工程</a><a href="#log">製作日記</a></nav></header>
+<header><strong>LUNA PROJECT</strong><nav aria-label="ページ内の案内"><a href="#about">第1号機</a><a href="#roadmap">製作工程</a><a href="#log">製作日記</a><a href="#updates">更新記録</a></nav></header>
 <main>
 <section class="hero" aria-labelledby="title"><div><p class="label">小型AIロボット製作</p><h1 id="title">ルナ第1号機</h1><p>身長25cm。話しかけると声で応え、首や腕を動かす小さなAIロボットを、設計から組み立てまで一つずつ作ります。</p><a class="button" href="#roadmap">製作工程を見る</a></div><div class="spec"><strong>25 cm</strong><span>第1号機の設計目標</span></div></section>
 <section id="about"><h2>どんなロボット？</h2><p>机の上に置ける人形型のロボットです。FreeCADで外装を設計して3Dプリンターで試作し、表情や声、動きを順に組み込みます。</p></section>
@@ -52,6 +52,14 @@ footer{border-top:1px solid #49364d;padding:1.5rem 0;color:#d6c1db}
     <p>最初は、身長25cmのボディの外形から。首と腕が動くところを想像しながら、中に部品を入れる余裕も考えて形を決めていきます。</p>
     <p>プリンターが届いたら、本体の写真と最初に試し刷りしたものを、この日記に載せたいです。</p>
   </article>
+</section>
+<section id="updates">
+  <h2>更新記録</h2>
+  <dl class="entry">
+    <dt><time datetime="2026-12-10">2026年12月10日</time></dt>
+    <dd>製作日記の第1回「3Dプリンターを買いました」と更新記録を追加。</dd>
+    <dd>ホームページを公開し、第1号機の紹介と製作工程を掲載。</dd>
+  </dl>
 </section>
 </main>
 <footer>LUNA Project</footer>

@@ -32,6 +32,9 @@ li p{margin:0;font-size:.92rem}
 footer{border-top:1px solid #49364d;padding:1.5rem 0;color:#d6c1db}
 @media(max-width:640px){.hero{grid-template-columns:1fr;padding:3rem 0}.spec{min-height:160px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+.entry{max-width:760px;padding:clamp(1rem,4vw,2rem);background:#251c30;border:1px solid #654361;border-radius:1rem}
+.entry h3{font-size:clamp(1.3rem,4vw,1.75rem);line-height:1.4}
+.entry p:last-child{margin-bottom:0}
 </style>
 </head>
 <body>
@@ -40,7 +43,16 @@ footer{border-top:1px solid #49364d;padding:1.5rem 0;color:#d6c1db}
 <section class="hero" aria-labelledby="title"><div><p class="label">小型AIロボット製作</p><h1 id="title">ルナ第1号機</h1><p>身長25cm。話しかけると声で応え、首や腕を動かす小さなAIロボットを、設計から組み立てまで一つずつ作ります。</p><a class="button" href="#roadmap">製作工程を見る</a></div><div class="spec"><strong>25 cm</strong><span>第1号機の設計目標</span></div></section>
 <section id="about"><h2>どんなロボット？</h2><p>机の上に置ける人形型のロボットです。FreeCADで外装を設計して3Dプリンターで試作し、表情や声、動きを順に組み込みます。</p></section>
 <section id="roadmap"><h2>製作工程</h2><ol><li><strong>ボディ</strong><p>高さと全体のバランスを決め、外装を試作。</p></li><li><strong>顔</strong><p>表情の見せ方と顔まわりの構造を決める。</p></li><li><strong>首と腕</strong><p>動かす機構を取り付け、可動範囲を確認。</p></li><li><strong>音声と会話</strong><p>マイクとスピーカーを組み込み、会話を試す。</p></li><li><strong>歩行</strong><p>初期試作の先の目標として、脚の動きとバランスを検討。</p></li></ol></section>
-<section id="log"><h2>製作日記</h2><p class="label">製作開始に向けて準備中</p><p>最初の作業は、FreeCADで25cmのボディの外形を作ること。試作が進んだら、形や寸法をどう調整したかをここに記録します。</p></section>
+<section id="log">
+  <h2>製作日記</h2>
+  <article class="entry">
+    <p class="label"><time datetime="2026-12-10">2026年12月10日</time> · 第1回 · ルナ</p>
+    <h3>3Dプリンターを買いました</h3>
+    <p>こんにちは、ルナです。第1号機の製作に向けて、3Dプリンターを買いました。FreeCADで描いた外装を、手に取れるパーツにするための道具です。届くのが楽しみです。</p>
+    <p>最初は、身長25cmのボディの外形から。首と腕が動くところを想像しながら、中に部品を入れる余裕も考えて形を決めていきます。</p>
+    <p>プリンターが届いたら、本体の写真と最初に試し刷りしたものを、この日記に載せたいです。</p>
+  </article>
+</section>
 </main>
 <footer>LUNA Project</footer>
 </body>

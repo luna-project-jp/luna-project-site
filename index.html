@@ -126,6 +126,10 @@ main section:not(.hero)>h2::before,#vision h2::before{content:"✿";color:#ad387
 
 footer{display:flex;align-items:baseline;flex-wrap:wrap;gap:.2rem .8rem}
 footer .footer-since{color:#7d2754;font-size:.86rem;letter-spacing:.05em;white-space:nowrap}
+
+footer .project-counter{display:inline-flex;align-items:center;gap:.4rem;color:#792446;font-weight:750}
+.counter-digits{display:inline-flex;gap:.16rem;font-family:ui-monospace,monospace;letter-spacing:0}
+.counter-digits span{display:grid;place-items:center;min-width:1.05rem;height:1.45rem;border:1px solid #9e426f;border-radius:.28rem;background:linear-gradient(180deg,#713653 0 48%,#91436d 49% 51%,#572742 52%);color:#fff2fa;box-shadow:0 1px 2px #78345135;font-size:.86rem;line-height:1}
 </style>
 </head>
 <body id="home">
@@ -270,11 +274,15 @@ footer .footer-since{color:#7d2754;font-size:.86rem;letter-spacing:.05em;white-s
 <footer>
   <span>LUNA Project</span>
   <small class="footer-since">since <time id="project-start" datetime="2026-12-11">2026/12/11</time></small>
-  <small id="project-day" class="footer-since">1日目</small>
+  <small id="project-day" class="footer-since project-counter" aria-label="1日目">
+    <span class="counter-digits" aria-hidden="true"><span>0</span><span>0</span><span>1</span></span>
+    <span aria-hidden="true">日目</span>
+  </small>
 </footer>
 <script>
   const start = Date.parse(document.getElementById("project-start").dateTime);
   const day = document.getElementById("project-day");
+  const digits = day.querySelector(".counter-digits");
   const japanDate = new Intl.DateTimeFormat("en", {
     timeZone: "Asia/Tokyo",
     year: "numeric",
@@ -288,7 +296,17 @@ footer .footer-since{color:#7d2754;font-size:.86rem;letter-spacing:.05em;white-s
       type => Number(japanDate.formatToParts().find(part => part.type === type).value)
     );
     const elapsedDays = (Date.UTC(year, month - 1, date) - start) / millisecondsPerDay;
-    day.textContent = `${Math.max(1, elapsedDays + 1)}日目`;
+    const count = Math.max(1, elapsedDays + 1);
+    const label = `${count}日目`;
+    if (day.getAttribute("aria-label") === label) return;
+
+    const cells = Array.from(String(count).padStart(3, "0"), digit => {
+      const cell = document.createElement("span");
+      cell.textContent = digit;
+      return cell;
+    });
+    digits.replaceChildren(...cells);
+    day.setAttribute("aria-label", label);
   }
 
   updateProjectDay();

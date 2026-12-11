@@ -127,6 +127,7 @@ main section:not(.hero)>h2::before,#vision h2::before{content:"✿";color:#ad387
 footer{display:flex;align-items:baseline;flex-wrap:wrap;gap:.2rem .8rem}
 footer .footer-since{color:#7d2754;font-size:.86rem;letter-spacing:.05em;white-space:nowrap}
 
+footer .visitor-counter{display:block;height:1.5rem;width:auto;align-self:center}
 footer .project-counter{display:inline-flex;align-items:center;gap:.4rem;color:#792446;font-weight:750}
 .counter-digits{display:inline-flex;gap:.16rem;font-family:ui-monospace,monospace;letter-spacing:0}
 .counter-digits span{display:grid;place-items:center;min-width:1.05rem;height:1.45rem;border:1px solid #9e426f;border-radius:.28rem;background:linear-gradient(180deg,#713653 0 48%,#91436d 49% 51%,#572742 52%);color:#fff2fa;box-shadow:0 1px 2px #78345135;font-size:.86rem;line-height:1}
@@ -278,6 +279,7 @@ footer .project-counter{display:inline-flex;align-items:center;gap:.4rem;color:#
     <span class="counter-digits" aria-hidden="true"><span>0</span><span>0</span><span>0</span><span>0</span><span>1</span></span>
     <span aria-hidden="true">日目</span>
   </small>
+  <img class="visitor-counter" src="https://hits.sh/luna-project-jp.github.io/luna-project-site.svg?label=%E7%B4%AF%E8%A8%88%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9&amp;color=b63675&amp;labelColor=713653" alt="累計アクセス数カウンター" height="24" referrerpolicy="no-referrer">
 </footer>
 <script>
   const start = Date.parse(document.getElementById("project-start").dateTime);

@@ -192,12 +192,16 @@ main section:not(.hero)>h2::before,#vision h2::before{content:"✿";color:#ad387
 </section>
 <section id="technology">
   <h2>製作に使う技術</h2>
+  <p>外装を作り、首と腕を動かし、声でやり取りできるところまで順に試します。</p>
   <div class="tech">
-    <article><h3>BlenderとCAD</h3><p>顔・髪・衣装の形を検討し、部品を入れるスペースや取り付け寸法を詰めます。</p></article>
-    <article id="printing"><h3>3Dプリント</h3><p>外装の形を小さなパーツから試し刷りし、サイズや組み合わせを確かめます。</p></article>
-    <article id="python"><h3>Python</h3><p>音声の入出力やモーターの動きを個別に試すためのプログラムを書きます。</p></article>
-    <article id="robotics"><h3>ロボットの制御</h3><p>首と腕の動きに必要なモーターと制御基板を検討し、試作機に組み込みます。</p></article>
+    <article><h3>3Dモデリングと寸法設計</h3><p>Blenderで顔・髪・衣装の形を検討します。CADでは外装の寸法や、内部部品の取り付け位置を詰めます。</p></article>
+    <article id="printing"><h3>3Dプリントと組み立て</h3><p>外装をいくつかの部品に分け、小さなパーツから試し刷りします。組み合わせたときの隙間や組み立てやすさを確かめます。</p></article>
+    <article id="robotics"><h3>関節とモーター</h3><p>首や腕の関節を設計し、サーボモーターなどで動かします。外装とぶつからずに動く範囲を試します。</p></article>
+    <article><h3>制御基板・電源・配線</h3><p>モーターや音声機器をつなぐ基板を選び、必要な電力や配線の収まりを確認します。</p></article>
+    <article id="python"><h3>Pythonと動作制御</h3><p>首や腕の動く順番や速さをプログラムで調整し、将来は返事に合わせたしぐさも試します。</p></article>
+    <article><h3>音声認識・会話AI・音声合成</h3><p>マイクで拾った声を文字に変え、会話AIで返事を作り、音声合成で読み上げる一連の流れを試します。</p></article>
   </div>
+  <p style="margin-top:1rem">表情を見せる方法や歩行、写真・声・映像を保存する仕組みは、今後の検討項目です。</p>
 </section>
 <section id="roadmap">
   <h2>開発ロードマップ</h2>

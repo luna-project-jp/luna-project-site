@@ -275,7 +275,7 @@ footer .project-counter{display:inline-flex;align-items:center;gap:.4rem;color:#
   <span>LUNA Project</span>
   <small class="footer-since">since <time id="project-start" datetime="2026-12-11">2026/12/11</time></small>
   <small id="project-day" class="footer-since project-counter" aria-label="1日目">
-    <span class="counter-digits" aria-hidden="true"><span>0</span><span>0</span><span>1</span></span>
+    <span class="counter-digits" aria-hidden="true"><span>0</span><span>0</span><span>0</span><span>0</span><span>1</span></span>
     <span aria-hidden="true">日目</span>
   </small>
 </footer>
@@ -300,7 +300,7 @@ footer .project-counter{display:inline-flex;align-items:center;gap:.4rem;color:#
     const label = `${count}日目`;
     if (day.getAttribute("aria-label") === label) return;
 
-    const cells = Array.from(String(count).padStart(3, "0"), digit => {
+    const cells = Array.from(String(count).padStart(5, "0"), digit => {
       const cell = document.createElement("span");
       cell.textContent = digit;
       return cell;

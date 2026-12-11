@@ -267,7 +267,34 @@ footer .footer-since{color:#7d2754;font-size:.86rem;letter-spacing:.05em;white-s
   </dl>
 </section>
 </main>
-<footer><span>LUNA Project</span><small class="footer-since">since <time datetime="2026-12-11">2026/12/11</time></small></footer>
+<footer>
+  <span>LUNA Project</span>
+  <small class="footer-since">since <time id="project-start" datetime="2026-12-11">2026/12/11</time></small>
+  <small id="project-day" class="footer-since">1日目</small>
+</footer>
+<script>
+  const start = Date.parse(document.getElementById("project-start").dateTime);
+  const day = document.getElementById("project-day");
+  const japanDate = new Intl.DateTimeFormat("en", {
+    timeZone: "Asia/Tokyo",
+    year: "numeric",
+    month: "numeric",
+    day: "numeric"
+  });
+  const millisecondsPerDay = 24 * 60 * 60 * 1000;
+
+  function updateProjectDay() {
+    const [year, month, date] = ["year", "month", "day"].map(
+      type => Number(japanDate.formatToParts().find(part => part.type === type).value)
+    );
+    const elapsedDays = (Date.UTC(year, month - 1, date) - start) / millisecondsPerDay;
+    day.textContent = `${Math.max(1, elapsedDays + 1)}日目`;
+  }
+
+  updateProjectDay();
+  setInterval(updateProjectDay, 1000);
+  document.addEventListener("visibilitychange", updateProjectDay);
+</script>
 </body>
 </html>
 

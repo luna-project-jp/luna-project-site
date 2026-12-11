@@ -124,7 +124,8 @@ main section:not(.hero)>h2::before,#vision h2::before{content:"✿";color:#ad387
   .reference-home .art-spec,.reference-home .art-goals{z-index:1}
 }
 
-footer .footer-since{display:block;margin-top:.18rem;color:#7d2754;font-size:.86rem;letter-spacing:.05em}
+footer{display:flex;align-items:baseline;flex-wrap:wrap;gap:.2rem .8rem}
+footer .footer-since{color:#7d2754;font-size:.86rem;letter-spacing:.05em;white-space:nowrap}
 </style>
 </head>
 <body id="home">
@@ -266,7 +267,7 @@ footer .footer-since{display:block;margin-top:.18rem;color:#7d2754;font-size:.86
   </dl>
 </section>
 </main>
-<footer>LUNA Project<small class="footer-since">since <time datetime="2026-12-11">2026/12/11</time></small></footer>
+<footer><span>LUNA Project</span><small class="footer-since">since <time datetime="2026-12-11">2026/12/11</time></small></footer>
 </body>
 </html>
 
